@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a Biological Engineering student at Cornell University. Outside of classes, I am a research assistant for the Nugen Research Group and on the Women's Varsity Equestrian team. I am passionate about synthetic biology and medicine and am looking for an internship in pharmaceutical and medical spaces.
