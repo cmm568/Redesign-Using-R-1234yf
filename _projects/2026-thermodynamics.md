@@ -3,6 +3,8 @@ title: Redesign using R-1234yf
 description: Thermodynamic analysis of refrigerant conversion
 technologies: Thermodynamics, Engineering Analysis
 featured: true
+image: /assets/images/Screenshot 2026-12-07 202600.png
+imagealt: Refrigeration cycle diagram
 ---
 
 This project evaluates the conversion of an automobile air-conditioning system from R-134a to R-1234yf while maintaining the same cooling capacity.
